@@ -1,0 +1,42 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ── Type checking / linting ────────────────────────────────────────────────────
+.mypy_cache/
+.ruff_cache/
+.pylint.d/
+
+# ── Testing ────────────────────────────────────────────────────────────────────
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ── Tool output ────────────────────────────────────────────────────────────────
+# Don't commit generated graph_build folders from other projects
+# (You may want to commit your own project's graph_build — that's fine)
+**/graph_build/
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

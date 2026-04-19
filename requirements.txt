@@ -1,0 +1,6 @@
+# Required (all standard library or very lightweight)
+# No API keys needed. No cloud services.
+
+# Optional — install for richer AST parsing across all languages
+# Without this, the tool falls back to regex (still works well)
+tree-sitter-languages>=1.8.0
